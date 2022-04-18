@@ -1,8 +1,9 @@
 Welcome to the alastria-identity-schemas wiki!
 
-[15:59] Alberto Abella FIWARE (Guest)
-schem 
-* https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/schema.json specification https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/doc/spec.md
+# Enlaces de Interés
+FIWARE:
+* https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/schema.json
+* https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/doc/spec.md
 
 JSON-LD:
 https://json-ld.org/playground/
@@ -18,5 +19,3 @@ https://datatracker.ietf.org/doc/html/rfc7517
 
 JWS (RFC 7515):
 https://datatracker.ietf.org/doc/html/rfc7515
-
-
