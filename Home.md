@@ -1,6 +1,8 @@
 # Welcome to the alastria-identity-schemas wiki!
 
-## Objetive: Align AlastriaID data models for Credendials and Presentations with EBSI initiative, and Normalize data models for projects based on AlastriaID
+## Objetive
+
+**Align AlastriaID data models for Credendials and Presentations with EBSI initiative, and Normalize data models for projects based on AlastriaID**
 
 ## EBSI
 
