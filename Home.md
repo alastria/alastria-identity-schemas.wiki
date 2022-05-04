@@ -4,7 +4,7 @@
 
 1) *Align* AlastriaID data models for *Credendials* and *Presentations* with EBSI initiative
 2) *Normalize* data models for projects based on AlastriaID
-3) *Stadarization* the use of *schemas* for vertial and horizontal sectors
+3) *Stadarization* the use of *schemas* for vertical and horizontal sectors
 
 ## EBSI:
 
