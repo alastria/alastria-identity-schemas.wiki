@@ -8,11 +8,11 @@
 
 ## EBSI:
 
-The type and sign methods are being discussed in EBSI at these moment, as seen in:
+The type and data proof methods are being discussed in EBSI at these moment, as seen in:
 
 * https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Verifiable+Credential+and+Verifiable+Presentation+proofs
 
-Seems that the format for modeling *Schemas* it's gonna be JWTs signed with any kind of asymetric algoritm.
+Seems that the syntax for modeling *Schemas* it's gonna be JWTs data proofs with any kind of asymetric algoritm like RSA or ECDSA
 
 W3C resume some of the advantages and problems with this combination:
 
