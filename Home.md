@@ -14,6 +14,10 @@ The type and sign methods are being discussed in EBSI at these moment, as seen i
 
 Seems that the format for modeling *Schemas* it's gonna be JWTs signed with any kind of asymetric algoritm.
 
+W3C resume some of the advantages and problems with this combination:
+
+* https://w3c.github.io/vc-imp-guide/#benefits-of-json-ld-and-ld-proofs
+
 # Links
 FIWARE examples:
 * https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/schema.json
