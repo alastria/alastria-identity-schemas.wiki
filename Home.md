@@ -18,16 +18,90 @@ W3C resume some of the advantages and problems with this combination:
 
 * https://w3c.github.io/vc-imp-guide/#benefits-of-json-ld-and-ld-proofs
 
+EBSI propose extending rfc7519:
+
+* JWT header: `kid` property
+* JWT payload: `vc` property
+
+Example:
+```
+{
+    "alg": "ES256",
+    "kid": "did:ebsi:z219z1CJKSbtFc69M2jHcFmq#key-1",
+    "typ": "JWT"
+}.{
+    "iss": "did:ebsi:z219z1CJKSbtFc69M2jHcFmq",
+    "sub": "did:ebsi:zsSgDXeYPhZ3AuKhTFneDf1",
+    "jti": "urn:ebsi:status:identity:verifiableID#1dee355d-0432-4910-ac9c-70d89e8d674e",
+    "iat": 1638360000,
+    "nbf": 1638360000,
+    "exp": 1953892800,
+    "vc": {
+        "@context": [
+            "https://www.w3.org/2018/credentials/v1"
+        ],
+        "id": "urn:ebsi:status:identity:verifiableID#1dee355d-0432-4910-ac9c-70d89e8d674e",
+        "type": [
+            "VerifiableCredential",
+            "VerifiableAttestation",
+            "VerifiableId"
+        ],
+        "issuer": "did:ebsi:z219z1CJKSbtFc69M2jHcFmq",
+        "issuanceDate": "2021-12-01T12:00:00.0Z",
+        "validFrom": "2021-12-01T12:00:00.0Z",
+        "expirationDate": "2031-12-01T12:00:00.0Z",
+        "credentialSubject": {
+            "id": "did:ebsi:zsSgDXeYPhZ3AuKhTFneDf1",
+            "familyName": "Doe",
+            "firstName": "John",
+            "dateOfBirth": "1999-03-22",
+            "personalIdentifier": "ES/AT/123456789"
+        },
+        "credentialSchema": {
+            "id": "https://api.preprod.ebsi.eu/trusted-schemas-registry/v1/schemas/0x14b05b9213dbe7d343ec1fe1d3c8c739a3f3dc5a59bae55eb38fa0c295124f49#",
+            "type": "FullJsonSchemaValidator2021"
+        },
+        "credentialStatus": {
+            "id": "urn:ebsi:status:identity:verifiableID#1dee355d-0432-4910-ac9c-70d89e8d674e",
+            "type": "CredentialStatusList2020"
+        },
+        "evidence": [{
+            "type": [
+                "DocumentVerification"
+            ],
+            "verifier": "did:ebsi:z219z1CJKSbtFc69M2jHcFmq",
+            "evidenceDocument": [
+                "Passport"
+            ],
+            "subjectPresence": "Physical",
+            "documentPresence": [
+                "Physical"
+            ]
+        }]
+    }
+}
+```
+
 # Links
 FIWARE examples:
 * https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/schema.json
 * https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/doc/spec.md
 
 # Data Models && RFCs:
+* https://schema.org/
 * W3C: https://www.w3.org/TR/vc-data-model/#claims
 * JSON-LD: https://json-ld.org/playground/
+* Data Integrity 1.0 (~LD-Proofs~): https://w3c-ccg.github.io/data-integrity-spec/
+* JaDES: https://www.etsi.org/deliver/etsi_ts/119100_119199/11918201/01.01.01_60/ts_11918201v010101p.pdf
 * JWT (RFC 7519): https://datatracker.ietf.org/doc/html/rfc7519
 * JWA (RFC 7518): https://datatracker.ietf.org/doc/html/rfc7518
 * JWK (RFC 7517): https://datatracker.ietf.org/doc/html/rfc7517
 * JWE (RFC 7516): https://datatracker.ietf.org/doc/html/rfc7516
 * JWS (RFC 7515): https://datatracker.ietf.org/doc/html/rfc7515
+* JSON Web Key Thumbprint(RFC 7638): https://datatracker.ietf.org/doc/html/rfc7638
+
+# Developers:
+* https://jwcrypto.readthedocs.io/en/latest/index.html
+* https://www.npmjs.com/package/jose
+* https://www.npmjs.com/package/did-jwt-vc
+
