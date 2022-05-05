@@ -27,6 +27,7 @@ W3C resume some of the advantages and problems with this combination:
 Current implementation for Credentials (Attestation) are:
 * https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Data+Models+and+Schemas
 * https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Defining+JSON+Schema+for+v+eID%2C+vAttestation%2C+vAttestion-Diploma%2C+vPresentation
+* https://ec.europa.eu/digital-building-blocks/code/projects/EBSI/repos/json-schema/browse
  
 EBSI propose extending rfc7519:
 
