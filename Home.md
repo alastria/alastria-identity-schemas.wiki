@@ -24,6 +24,10 @@ W3C resume some of the advantages and problems with this combination:
 
 * https://w3c.github.io/vc-imp-guide/#benefits-of-json-ld-and-ld-proofs
 
+Current implementation for Credentials (Attestation) are:
+* https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Data+Models+and+Schemas
+* https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Defining+JSON+Schema+for+v+eID%2C+vAttestation%2C+vAttestion-Diploma%2C+vPresentation
+ 
 EBSI propose extending rfc7519:
 
 * JWT header: `kid` property
