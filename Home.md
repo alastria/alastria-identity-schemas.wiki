@@ -6,6 +6,12 @@
 2) *Normalize* data models for projects based on AlastriaID
 3) *Stadarization* the use of *schemas* for vertical and horizontal sectors
 
+## Objetives for a VC:
+* Selective disclosure
+* Offline usage
+* Crypto agility
+* Anti-correlation capabilities
+
 ## EBSI:
 
 The type and data proof methods are being discussed in EBSI at these moment, as seen in:
@@ -99,6 +105,9 @@ FIWARE examples:
 * JWE (RFC 7516): https://datatracker.ietf.org/doc/html/rfc7516
 * JWS (RFC 7515): https://datatracker.ietf.org/doc/html/rfc7515
 * JSON Web Key Thumbprint(RFC 7638): https://datatracker.ietf.org/doc/html/rfc7638
+
+## Other Data Models for VCs:
+Signing credentials and presentatios are being discussed in others forums, like Internet Identity Workshop (https://docs.google.com/document/d/1aNHvPhFv85HHlG8Ry2etrw15KdY830oAL804rMFY9bY/edit#heading=h.rpqzumxlevzk) OR W3C (https://docs.google.com/spreadsheets/d/1WJ1pOH6zmZacuWgoAVfIHLI9Q1EPXbScY44w2gqv9vo/edit#gid=0)
 
 # Developers:
 * https://jwcrypto.readthedocs.io/en/latest/index.html
