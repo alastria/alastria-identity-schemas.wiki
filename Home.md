@@ -8,9 +8,9 @@
 
 ## Objetives for a VC:
 * Selective disclosure
+* Anti-correlation capabilities
 * Offline usage
 * Crypto agility
-* Anti-correlation capabilities
 
 ## EBSI:
 
