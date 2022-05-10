@@ -101,7 +101,7 @@ FIWARE examples:
 # Data Models && RFCs:
 * https://schema.org/
 * W3C: https://www.w3.org/TR/vc-data-model/#claims
-* JSON-LD: https://json-ld.org/playground/
+* JSON-LD (Linked Data Proofs): https://json-ld.org/playground/
 * Data Integrity 1.0 (~LD-Proofs~): https://w3c-ccg.github.io/data-integrity-spec/
 * JaDES: https://www.etsi.org/deliver/etsi_ts/119100_119199/11918201/01.01.01_60/ts_11918201v010101p.pdf
 * JWT (RFC 7519): https://datatracker.ietf.org/doc/html/rfc7519
