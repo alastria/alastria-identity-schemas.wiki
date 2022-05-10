@@ -120,4 +120,5 @@ Signing credentials and presentatios are being discussed in others forums, like 
 * https://jwcrypto.readthedocs.io/en/latest/index.html
 * https://www.npmjs.com/package/jose
 * https://www.npmjs.com/package/did-jwt-vc
+* https://github.com/digitalbazaar/vc-js
 
