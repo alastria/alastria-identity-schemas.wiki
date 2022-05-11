@@ -100,9 +100,9 @@ FIWARE examples:
 
 # Data Models && RFCs:
 * https://schema.org/
-* W3C: https://www.w3.org/TR/vc-data-model/#claims
+* W3C Data Models: https://www.w3.org/TR/vc-data-model/#claims
+* W3C Data Integrity 1.0 (~LD-Proofs~): https://w3c-ccg.github.io/data-integrity-spec/
 * JSON-LD + Linked Data Proofs: https://json-ld.org/playground/
-* Data Integrity 1.0 (~LD-Proofs~): https://w3c-ccg.github.io/data-integrity-spec/
 * JaDES: https://www.etsi.org/deliver/etsi_ts/119100_119199/11918201/01.01.01_60/ts_11918201v010101p.pdf
 * JWT (RFC 7519): https://datatracker.ietf.org/doc/html/rfc7519
 * JWA (RFC 7518): https://datatracker.ietf.org/doc/html/rfc7518
@@ -121,4 +121,5 @@ Signing credentials and presentatios are being discussed in others forums, like 
 * https://www.npmjs.com/package/jose
 * https://www.npmjs.com/package/did-jwt-vc
 * https://github.com/digitalbazaar/vc-js
+
 
