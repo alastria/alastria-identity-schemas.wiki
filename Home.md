@@ -28,7 +28,17 @@ Current implementation for Credentials (Attestation) are:
 * https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Data+Models+and+Schemas
 * https://ec.europa.eu/digital-building-blocks/wikis/display/EBSIDOC/Defining+JSON+Schema+for+v+eID%2C+vAttestation%2C+vAttestion-Diploma%2C+vPresentation
 * https://ec.europa.eu/digital-building-blocks/code/projects/EBSI/repos/json-schema/browse
- 
+
+Credentials, according to the W3C, must express at least one proof mechanism and the details necessary to evaluate that proof in order for a credential or presentation to be a verifiable credential or a verifiable presentation.
+
+This specification proposes two classes of testing mechanisms: external tests and embedded tests.
+- an external test is one that wraps an expression of this data model as a JSON web token
+- an embedded proof is a mechanism where the proof is included in the data, such as a Linked Data Signature.
+
+When embedding a test, the test property MUST be used accoring with W3C Verifiable Credentials Data Model v1.1.
+
+So, *the credentials must be modeled with a JSON-LD that includes the credential in the "vc" field*.
+
 EBSI propose extending rfc7519:
 
 * JWT header: `kid` property
