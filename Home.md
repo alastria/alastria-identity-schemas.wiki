@@ -117,9 +117,18 @@ FIWARE examples:
 Signing credentials and presentatios are being discussed in others forums, like Internet Identity Workshop (https://docs.google.com/document/d/1aNHvPhFv85HHlG8Ry2etrw15KdY830oAL804rMFY9bY/edit#heading=h.rpqzumxlevzk) and W3C (https://docs.google.com/spreadsheets/d/1WJ1pOH6zmZacuWgoAVfIHLI9Q1EPXbScY44w2gqv9vo/edit#gid=0)
 
 # Developers:
-* https://jwcrypto.readthedocs.io/en/latest/index.html
+
 * https://www.npmjs.com/package/jose
 * https://www.npmjs.com/package/did-jwt-vc
+
 * https://github.com/digitalbazaar/vc-js
+* https://github.com/decentralized-identity/did-jwt
+* https://w3c-ccg.github.io/vc-json-schemas/v1/index.html
+* https://w3c-ccg.github.io/vc-json-schemas/v2/index.html
+* https://w3c-ccg.github.io/data-integrity-spec/
+* https://w3c-ccg.github.io/ldp-bbs2020/context/v1
+
+* https://jwcrypto.readthedocs.io/en/latest/index.html
+
 
 
