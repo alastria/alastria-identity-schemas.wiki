@@ -130,14 +130,13 @@ Signing credentials and presentatios are being discussed in others forums, like 
 
 * https://www.npmjs.com/package/jose
 * https://www.npmjs.com/package/did-jwt-vc
-
 * https://github.com/digitalbazaar/vc-js
 * https://github.com/decentralized-identity/did-jwt
+* https://w3c.github.io/json-ld-syntax
 * https://w3c-ccg.github.io/vc-json-schemas/v1/index.html
 * https://w3c-ccg.github.io/vc-json-schemas/v2/index.html
 * https://w3c-ccg.github.io/data-integrity-spec/
 * https://w3c-ccg.github.io/ldp-bbs2020/context/v1
-
 * https://jwcrypto.readthedocs.io/en/latest/index.html
 
 
