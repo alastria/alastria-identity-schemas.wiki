@@ -139,5 +139,8 @@ Signing credentials and presentatios are being discussed in others forums, like 
 * https://w3c-ccg.github.io/ldp-bbs2020/context/v1
 * https://jwcrypto.readthedocs.io/en/latest/index.html
 
-
-
+# Extensiones JSON-LD
+* http://linkeddatatools.com/index.php
+** http://linkeddatatools.com/introducing-rdfs-owl
+* https://www.w3.org/TR/owl2-overview/
+* https://www.w3.org/2001/sw/wiki/RDFS
