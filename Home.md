@@ -141,6 +141,13 @@ Signing credentials and presentatios are being discussed in others forums, like 
 
 # Extensiones JSON-LD
 * http://linkeddatatools.com/index.php
-** http://linkeddatatools.com/introducing-rdfs-owl
+* http://linkeddatatools.com/introducing-rdfs-owl
 * https://www.w3.org/TR/owl2-overview/
 * https://www.w3.org/2001/sw/wiki/RDFS
+
+# W3C Working Groups:
+* https://github.com/w3c/vc-data-model
+* https://github.com/w3c/vc-test-suite
+* https://github.com/w3c/vc-imp-guide
+* https://github.com/w3c/vc-use-cases
+* https://github.com/w3c/vc-wg-charter
