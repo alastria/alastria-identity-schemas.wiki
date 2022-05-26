@@ -151,3 +151,8 @@ Signing credentials and presentatios are being discussed in others forums, like 
 * https://github.com/w3c/vc-imp-guide
 * https://github.com/w3c/vc-use-cases
 * https://github.com/w3c/vc-wg-charter
+
+# Schema Utils
+## affinidi
+* https://academy.affinidi.com/create-custom-verifiable-credentials-with-affinidis-schema-manager-86149b2d49d6?gi=7300c73b21aa
+* https://ui.schema.affinidi.com/schemas
