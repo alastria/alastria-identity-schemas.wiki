@@ -6,7 +6,7 @@
 2) *Normalize* data models for projects based on AlastriaID
 3) *Stadarization* the use of *schemas* for vertical and horizontal sectors
 
-## Objetives for a VC:
+## Objetives for a VC/VP:
 * Selective disclosure
 * Anti-correlation capabilities
 * Offline usage
