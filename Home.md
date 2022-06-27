@@ -103,6 +103,14 @@ Example:
 }
 ```
 
+## EBSI Login: 
+If you have an account as a user of the European Commission portal, you can obtain a JWT access token at the following URL:
+* https://app.preprod.ebsi.eu/users-onboarding
+
+## EBSI Schemas:
+At the moment schemas can be found, based on the confirmation tests of the wallets supported by EBSI:
+* EBSI Verifiable Attestation, https://api.preprod.ebsi.eu/, can be found in https://github.com/alastria/alastria-identity-schemas
+
 # Links
 FIWARE examples:
 * https://github.com/smart-data-models/dataModel.DistributedLedgerTech/blob/master/DLTtxReceipt/schema.json
