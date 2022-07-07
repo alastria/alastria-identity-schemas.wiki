@@ -106,6 +106,7 @@ Example:
 ## EBSI Login: 
 If you have an account as a user of the European Commission portal, you can obtain a JWT access token at the following URL:
 * https://app.preprod.ebsi.eu/users-onboarding
+* https://api.preprod.ebsi.eu/docs/apis
 
 ## EBSI Schemas:
 At the moment schemas can be found, based on the confirmation tests of the wallets supported by EBSI:
