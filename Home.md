@@ -164,3 +164,7 @@ Signing credentials and presentatios are being discussed in others forums, like 
 ## affinidi
 * https://academy.affinidi.com/create-custom-verifiable-credentials-with-affinidis-schema-manager-86149b2d49d6?gi=7300c73b21aa
 * https://ui.schema.affinidi.com/schemas
+
+## Orgs
+* https://github.com/FIWARE/data-models
+* https://github.com/SEMICeu
