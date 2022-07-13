@@ -169,3 +169,4 @@ Signing credentials and presentatios are being discussed in others forums, like 
 ## Orgs
 * https://github.com/FIWARE/data-models
 * https://github.com/SEMICeu
+* https://github.com/Open-Credentialing-Initiative
