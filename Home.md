@@ -129,11 +129,12 @@ FIWARE examples:
 * JWE (RFC 7516): https://datatracker.ietf.org/doc/html/rfc7516
 * JWS (RFC 7515): https://datatracker.ietf.org/doc/html/rfc7515
 * JSON Web Key Thumbprint(RFC 7638): https://datatracker.ietf.org/doc/html/rfc7638
-* CWT (CBOR Web Token): https://datatracker.ietf.org/doc/html/rfc8392
-* COSE (CBOR Object Signing and Encryption): https://datatracker.ietf.org/doc/html/rfc8152
+* CBOR - CWT (CBOR Web Token): https://datatracker.ietf.org/doc/html/rfc8392
+* CBOR - COSE (CBOR Object Signing and Encryption): https://datatracker.ietf.org/doc/html/rfc8152
+* mDL - Mobile Driver’s License - ISO/IEC 18013-5:2021
 
 ## Other Data Models for VCs:
-Signing credentials and presentatios are being discussed in others forums, like Internet Identity Workshop (https://docs.google.com/document/d/1aNHvPhFv85HHlG8Ry2etrw15KdY830oAL804rMFY9bY/edit#heading=h.rpqzumxlevzk) and W3C (https://docs.google.com/spreadsheets/d/1WJ1pOH6zmZacuWgoAVfIHLI9Q1EPXbScY44w2gqv9vo/edit#gid=0)
+Signing credentials and presentatios are being discussed in others forums, like Internet Identity Workshop (https://docs.google.com/document/d/1aNHvPhFv85HHlG8Ry2etrw15KdY830oAL804rMFY9bY/edit#heading=h.r(pqzumxlevzk) and W3C (https://docs.google.com/spreadsheets/d/1WJ1pOH6zmZacuWgoAVfIHLI9Q1EPXbScY44w2gqv9vo/edit#gid=0)
 
 # Developers:
 
