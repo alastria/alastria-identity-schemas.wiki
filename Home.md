@@ -119,6 +119,7 @@ FIWARE examples:
 
 # Data Models && RFCs:
 * https://schema.org/
+* https://smartdatamodels.org
 * W3C Data Models: https://www.w3.org/TR/vc-data-model/#claims
 * W3C Data Integrity 1.0 (~LD-Proofs~): https://w3c-ccg.github.io/data-integrity-spec/
 * JSON-LD + Linked Data Proofs: https://json-ld.org/playground/
