@@ -169,6 +169,6 @@ Signing credentials and presentatios are being discussed in others forums, like 
 * https://ui.schema.affinidi.com/schemas
 
 ## Orgs
-* https://github.com/FIWARE/data-models
+* https://github.com/smart-data-models
 * https://github.com/SEMICeu
 * https://github.com/Open-Credentialing-Initiative (https://open-credentialing-initiative.github.io/api-specifications/latest/index.html#/VerifiablePresentation/postVerfiablePresentationVerification)
